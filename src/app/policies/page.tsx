@@ -127,8 +127,7 @@ export default function PoliciesPage() {
         </section>
 
         <div className="checkout-agreement">
-          <label className="agreement-label">
-            <input type="checkbox" className="agreement-checkbox" />
+          <label className="agreement-label
             <p>I have read and agree to the <span>[Terms & Policies]</span> of Trendo.</p>
           </label>
         </div>
