@@ -90,7 +90,20 @@ export default function PoliciesPage() {
 
         <section className="policy-section">
           <h2 className="policy-heading">
-            4. Corporate & Management Details
+            4. Child Safety Policy
+          </h2>
+          <ul className="policy-list">
+            <li>
+              <p>
+               Trendo platform strictly prohibits any content that promotes or facilitates child sexual abuse or exploitation. We have zero tolerance for such activities and cooperate fully with authorities to ensure a safe environment for all users.
+              </p>
+            </li>
+          </ul>
+        </section>
+
+        <section className="policy-section">
+          <h2 className="policy-heading">
+            5. Corporate & Management Details
           </h2>
           <ul className="policy-list">
             <li>
