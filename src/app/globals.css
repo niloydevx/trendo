@@ -1847,9 +1847,4 @@ footer {
   .policy-list p {
     font-size: 15px;
   }
-
-  /* Ei onsho tuku add korlam banner choto korar jonno */
-  .payment-banner-img {
-    max-width: 280px; /* Mobile e banner choto hobe */
-  }
 }

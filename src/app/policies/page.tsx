@@ -193,22 +193,6 @@ export default function PoliciesPage() {
             <p>I have read and agree to the <span>[Terms & Policies]</span> of Trendo.</p>
           </label>
         </div>
-
-        {/* SSL & Payment Banner - NO Error, Pure CSS Hover */}
-        <div style={{ 
-          display: 'flex', 
-          justifyContent: 'center', 
-          alignItems: 'center', 
-          marginTop: '60px', 
-          padding: '0 20px' 
-        }}>
-          <img 
-            src="/banner.png" 
-            alt="Secure Payment Methods" 
-            className="payment-banner-img"
-          />
-        </div>
-        
       </div>
     </main>
   );
